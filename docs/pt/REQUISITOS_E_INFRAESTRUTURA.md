@@ -1,3 +1,5 @@
+🌐 **Idioma / Language:** 🇧🇷 Português | [🇺🇸 English](../en/REQUIREMENTS_AND_INFRASTRUCTURE.md)
+
 # Requisitos de Sistema e Infraestrutura (PGS Plus)
 
 Este documento descreve os requisitos de hardware, rede, segurança e infraestrutura necessários para a implantação e operação segura do servidor de monitoramento do **TBi PGS Plus**.

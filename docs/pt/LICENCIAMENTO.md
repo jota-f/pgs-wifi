@@ -1,3 +1,5 @@
+🌐 **Idioma / Language:** 🇧🇷 Português | [🇺🇸 English](../en/LICENSING.md)
+
 # Licenciamento de Software (PGS Plus)
 
 Este documento detalha o licenciamento da stack de monitoramento do **TBi PGS Plus** para responder a auditorias e validações das equipes de TI e Jurídico de clientes/parceiros.

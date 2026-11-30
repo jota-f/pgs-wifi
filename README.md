@@ -1,3 +1,5 @@
+🌐 **Idioma / Language:** 🇧🇷 Português | [🇺🇸 English](./README_EN.md)
+
 # PGSwifi — Monitoramento
 
 Este repositório contém uma stack Docker Compose para um servidor de monitoramento que usa:
@@ -10,10 +12,11 @@ Objetivo: fornecer um template que possa ser reaproveitado em outros servidores.
 
 ---
 
-### 📄 Licenciamento e Infraestrutura (TI)
-Para responder a dúvidas de homologação, segurança e infraestrutura das equipes de TI:
-*   👉 **[LICENCIAMENTO.md](file:///c:/Users/snipe/Downloads/esab/setta/servidor/pgswifi/LICENCIAMENTO.md)**: Detalhes sobre licenças Open Source (Mosquitto, Telegraf, InfluxDB, Grafana) e uso comercial sem custo.
-*   👉 **[REQUISITOS_E_INFRAESTRUTURA.md](file:///c:/Users/snipe/Downloads/esab/setta/servidor/pgswifi/REQUISITOS_E_INFRAESTRUTURA.md)**: Requisitos de hardware, portas de firewall, sincronização NTP, dimensionamento de disco e backups.
+### 📚 Documentação Técnica, Arquitetura e Configuração
+* 👉 **[Arquitetura de Serviços e Servidor](./docs/pt/ARQUITETURA.md)**: Topologia da solução, modelo TCP/IP, especificações de rádio Wi-Fi/MQTT do PGS Plus e formato do payload JSON.
+* 👉 **[Configuração do PGS com o Aplicativo (ConfigApp2)](./docs/pt/CONFIGURACAO_PGS_APP.md)**: Guia passo a passo para colocar o PGS em Modo AP, configurar perfis no app, leitura completa do display/diagnósticos e módulo RFID.
+* 👉 **[Licenciamento](./docs/pt/LICENCIAMENTO.md)**: Detalhes sobre licenças Open Source (Mosquitto, Telegraf, InfluxDB, Grafana) e uso comercial.
+* 👉 **[Requisitos e Infraestrutura (TI)](./docs/pt/REQUISITOS_E_INFRAESTRUTURA.md)**: Requisitos de hardware, portas de firewall, sincronização NTP, dimensionamento de disco e backups.
 
 ---
 
